@@ -1,0 +1,15 @@
+{
+  "threshold": 0.29053477378775894,
+  "roc_auc": 0.9995554846938776,
+  "pr_auc": 0.9894661988058563,
+  "precision": 0.9555555555555556,
+  "recall": 0.9675,
+  "f1": 0.9614906832298137,
+  "f2": 0.965087281775362,
+  "true_negatives": 19582,
+  "false_positives": 18,
+  "false_negatives": 13,
+  "true_positives": 387,
+  "false_positive_rate": 0.0009183673469387755,
+  "fraud_capture_rate": 0.9675
+}
